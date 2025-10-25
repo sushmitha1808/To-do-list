@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realistic To-Do List</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <h1>To-Do List</h1>
+        
+        <div class="input-group">
+            <input type="text" id="new-task" placeholder="Enter Task">
+            <select id="task-priority">
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+            <input type="date" id="task-date">
+            <input type="time" id="task-time">
+            <input type="text" id="task-category" placeholder="Category">
+            <button id="add-task">Add Task</button>
+        </div>
+
+        <div class="filter-group">
+            <input type="text" id="search-bar" placeholder="Search tasks">
+            <button class="filter-btn" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+            <button class="filter-btn" data-filter="low">Low Priority</button>
+            <button class="filter-btn" data-filter="medium">Medium Priority</button>
+            <button class="filter-btn" data-filter="high">High Priority</button>
+            <button class="sort-btn" data-sort="priority">Sort by Priority</button>
+            <button class="sort-btn" data-sort="date">Sort by Date</button>
+        </div>
+
+        <table id="task-table">
+            <thead>
+                <tr>
+                    <th>Task</th>
+                    <th>Priority</th>
+                    <th>Due Date</th>
+                    <th>Time</th>
+                    <th>Category</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="task-list"></tbody>
+        </table>
+
+        <div class="progress">
+            <div id="progress-bar"></div>
+        </div>
+
+        <button id="toggle-dark-mode">Toggle Dark Mode</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
